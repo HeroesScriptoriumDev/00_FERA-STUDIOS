@@ -1,0 +1,40 @@
+@charset "utf-8";
+
+/*
+*
+*   File: index_styles.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+.hero {
+    background:
+        radial-gradient(ellipse at 80% 43%, rgba(246, 39, 130, .13), transparent 36%),
+        radial-gradient(ellipse at 72% 68%, rgba(54, 220, 232, .08), transparent 34%);
+}
+
+.hero::before {
+    content: "";
+    opacity: .32;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .06) 1px, transparent 1px);
+    background-size: 52px 52px;
+    mask-image: linear-gradient(90deg, transparent, black 35%, transparent);
+    transform: perspective(800px) rotateY(-24deg) rotateX(8deg);
+}
+
+.hero-copy p {
+    color: #c0bbc5;
+    font-size: clamp(1.05rem, 1.6vw, 1.22rem);
+    line-height: 1.75;
+}
+
+.hero-emblem {
+    filter: drop-shadow(0 24px 56px rgba(0, 0, 0, .38));
+}
+
+@media (max-width: 640px) {
+    .hero-copy p { font-size: 1rem; }
+}

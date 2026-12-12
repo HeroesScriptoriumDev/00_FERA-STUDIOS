@@ -1,0 +1,29 @@
+@charset "utf";
+
+/*
+*
+*   File: songwriting_layout.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+.song-grid > .eyebrow {
+    grid-column: 1 / -1;
+}
+
+.song-grid > .album-shuffle {
+    grid-column: 3 / 5;
+}
+
+.album-shuffle .shuffle-player {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.song-grid > .project-card.album-shuffle {
+    grid-column: 3 / 5;
+    justify-self: stretch;
+    width: auto;
+    max-width: none;
+}

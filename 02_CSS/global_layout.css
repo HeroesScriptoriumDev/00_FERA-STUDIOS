@@ -1,0 +1,497 @@
+@charset "utf-8";
+
+/*
+*
+*   File: global_layout.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+.wrap {
+    width: min(var(--max), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.site-header {
+    position: relative;
+    z-index: 5;
+}
+
+.header-inner {
+    min-height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    display: block;
+    flex: 0 0 auto;
+    width: 46px;
+    height: 46px;
+}
+
+.brand-mark img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-name small {
+    display: block;
+    margin-top: 5px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav .nav-contact {
+    padding: 10px 14px;
+}
+
+.menu-toggle {
+    display: none;
+    padding: 8px 11px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 19px;
+}
+
+.section {
+    padding: 112px 0;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 36px;
+    margin-bottom: 42px;
+}
+
+.section-head h2 {
+    max-width: 660px;
+    margin: 10px 0 0;
+}
+
+.section-head p {
+    max-width: 390px;
+    margin: 0;
+}
+
+.division-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.division {
+    position: relative;
+    overflow: hidden;
+    min-height: 290px;
+    padding: 28px;
+}
+
+.division h3 {
+    margin: 62px 0 10px;
+}
+
+.division p {
+    max-width: 310px;
+    margin: 0;
+}
+
+.wordmark {
+    position: absolute;
+    top: 23px;
+    right: 24px;
+}
+
+.software-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    min-height: 390px;
+    padding: 30px;
+}
+
+.product-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.product-symbol {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+}
+
+.tag {
+    padding: 7px 9px;
+}
+
+.product h3 {
+    margin: 46px 0 12px;
+}
+
+.product p {
+    max-width: 470px;
+    margin: 0 0 24px;
+}
+
+.product-foot {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.product-foot span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin: 0 9px 1px 0;
+}
+
+.studio-story {
+    display: grid;
+    grid-template-columns: .75fr 1.25fr;
+    align-items: start;
+    gap: 80px;
+}
+
+.story-copy h2 {
+    margin: 12px 0 22px;
+}
+
+.story-copy p {
+    max-width: 700px;
+}
+
+.story-line {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 29px;
+}
+
+.story-line::before {
+    content: "";
+    display: block;
+    width: 46px;
+    height: 1px;
+}
+
+.contact {
+    margin-top: 0;
+    padding: 72px 0;
+}
+
+.contact-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.contact h2 {
+    margin: 8px 0 0;
+}
+
+.contact p {
+    max-width: 390px;
+    margin: 10px 0 0;
+}
+
+
+.footer {
+    padding: 26px 0;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.page-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 78px 0 68px;
+}
+
+.page-hero-inner {
+    position: relative;
+    max-width: 900px;
+}
+
+.page-hero h1 {
+    max-width: 900px;
+    margin: 18px 0 20px;
+}
+
+.page-hero p {
+    max-width: 720px;
+}
+
+.page-body {
+    padding: 74px 0 96px;
+}
+
+.page-section + .page-section {
+    margin-top: 76px;
+}
+
+.page-section h2 {
+    margin: 8px 0 18px;
+}
+
+.page-lede {
+    max-width: 760px;
+}
+
+.feature-grid,
+.project-grid,
+.service-grid,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.feature-card,
+.project-card,
+.service-card,
+.product-card {
+    min-height: 240px;
+    padding: 26px;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+}
+
+:is(.feature-card, .project-card, .service-card, .product-card) :is(h2, h3) {
+    margin: 22px 0 10px;
+}
+
+:is(.feature-card, .project-card, .service-card, .product-card) p {
+    max-width: 560px;
+    margin: 0;
+}
+
+.feature-card .card-link {
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.project-card,
+.service-card,
+.product-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.status-tag {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 6px 9px;
+}
+
+.founder-layout {
+    display: grid;
+    grid-template-columns: .7fr 1.3fr;
+    align-items: center;
+    gap: 56px;
+}
+
+.founder-portrait {
+    width: min(100%, 340px);
+    justify-self: center;
+}
+
+.founder-copy p {
+    max-width: 680px;
+}
+
+.history-note {
+    padding: 24px 26px;
+}
+
+.history-note p {
+    margin: 0;
+}
+
+.page-contact {
+    margin-top: 0;
+}
+
+@media (max-width: 850px) {
+    .section { padding: 82px 0; }
+
+    .studio-story {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .founder-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .founder-portrait {
+        width: min(70vw, 300px);
+    }
+}
+
+@media (max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        inset-inline: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 20px 16px;
+    }
+
+    .nav.open { display: flex; }
+    .nav a { padding: 13px 5px; }
+    .nav .nav-contact { margin-top: 7px; }
+}
+
+@media (max-width: 640px) {
+    .wrap { width: min(var(--max), calc(100% - 32px)); }
+    .header-inner { min-height: 72px; }
+    .section-head { display: block; }
+    .section-head p { margin-top: 18px; }
+
+    .division-grid,
+    .software-grid,
+    .feature-grid,
+    .project-grid,
+    .service-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .division { min-height: 245px; }
+    .division h3 { margin-top: 45px; }
+
+    .product {
+        min-height: 340px;
+        padding: 24px;
+    }
+
+    .contact-inner { 
+        display: block; 
+    }
+
+    .contact-slot {
+        flex: 0 0 auto;
+        text-align: right;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-hero { padding: 56px 0 48px; }
+    .page-body { padding: 56px 0 72px; }
+    .page-section + .page-section { margin-top: 54px; }
+
+    .feature-card,
+    .project-card,
+    .service-card,
+    .product-card {
+        min-height: 210px;
+        padding: 22px;
+    }
+}
+
+.project-card:has(> audio.project-thumbnail) {
+    width: 100%;
+    max-width: 280px;
+    justify-self: start;
+    padding: 20px;
+}
+
+.project-card > audio.project-thumbnail {
+    margin: 0 0 20px;
+}
+
+.song-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.song-grid > .project-card {
+    width: 100%;
+    min-width: 0;
+    max-width: 320px;
+    padding: 16px;
+}
+
+.song-grid > .project-card > audio.project-thumbnail {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: 54px;
+    margin: 0 0 12px;
+}
+
+@media (max-width: 640) {
+    .contact-inner {
+        display: block;
+    }
+
+    .contact-slot {
+        margin-top: 22px;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 1050px) {
+    .song-grid { 
+        grid-template-columns: repeat(2, minmax(0, 1fr)); 
+    }
+}
+
+@media (max-width: 600px) {
+    .song-grid { 
+        grid-template-columns: minmax(0, 1fr); 
+    }
+}

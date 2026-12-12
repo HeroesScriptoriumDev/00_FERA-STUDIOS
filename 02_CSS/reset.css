@@ -1,0 +1,19 @@
+@charset "utf-8";
+
+/*
+*
+*   File: reset.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}

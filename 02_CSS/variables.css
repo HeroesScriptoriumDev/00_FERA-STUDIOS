@@ -1,0 +1,23 @@
+@charset "utf-8";
+
+/*
+*
+*   File: variables.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+:root {
+    color-scheme: dark;
+    --bg: #111114;
+    --panel: #19191e;
+    --panel-2: #202027;
+    --ink: #f4f2f5;
+    --muted: #aaa6b1;
+    --line: rgba(255, 255, 255, .12);
+    --pink: #f62782;
+    --coral: #fa5c5c;
+    --cyan: #36dce8;
+    --max: 1200px;
+}

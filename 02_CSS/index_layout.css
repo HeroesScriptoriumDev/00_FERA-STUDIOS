@@ -1,0 +1,88 @@
+@charset "utf-8";
+
+/*
+*
+*   File: index_layout.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+.hero {
+    position: relative;
+    display: grid;
+    align-items: center;
+    overflow: hidden;
+    min-height: 760px;
+    padding: 150px 0 96px;
+}
+
+.hero::before {
+    position: absolute;
+    inset: 90px -12% 0 42%;
+}
+
+.hero-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 72px;
+}
+
+.hero-copy {
+    max-width: 720px;
+}
+
+.hero-copy h1 {
+    max-width: 780px;
+    margin: 22px 0;
+}
+
+.hero-copy p {
+    max-width: 580px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 34px;
+}
+
+.hero-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 420px;
+}
+
+.hero-emblem {
+    display: block;
+    width: min(100%, 480px);
+    height: auto;
+}
+
+@media (max-width: 850px) {
+    .hero {
+        min-height: auto;
+        padding: 145px 0 72px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .hero-art { min-height: 390px; }
+    .hero-emblem { width: min(80vw, 390px); }
+}
+
+@media (max-width: 640px) {
+    .hero-art {
+        min-height: 315px;
+        margin-inline: -8px;
+    }
+
+    .hero-emblem { width: min(78vw, 330px); }
+}

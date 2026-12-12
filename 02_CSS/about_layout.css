@@ -1,0 +1,13 @@
+@charset "utf-8";
+
+/*
+*
+*   File: about_layout.css
+*   Author: Matthew Ferreira
+*   Verified: 3 December, 2026
+*
+*/
+
+.page-section > .eyebrow + .feature-grid {
+    margin-top: 16px;
+}
